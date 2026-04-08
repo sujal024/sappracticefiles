@@ -1,0 +1,19 @@
+<mvc:View controllerName="demo.practice.practice.controller.View14"
+xmlns:mvc="sap.ui.core.mvc" 
+xmlns="sap.m"
+>
+
+<VBox class = "sapUiSmallMargin" width="20rem">
+    <Title text="Show / Hide Section" class = "sapUiSmallMarginBottom" />
+    
+    <Button text="Toggle Section"
+    type="Emphasized"
+    press = "onToggle">
+    </Button>
+    <VBox visible = "{/isVisible}" class = "sapUiSmallMarginTop">
+        <Text text="this section is dynamcally shown or hidden"></Text>
+        <Input placeholder="Inside Section"></Input>
+        
+    </VBox>
+</VBox>
+</mvc:View>

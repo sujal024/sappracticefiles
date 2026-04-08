@@ -1,0 +1,26 @@
+<mvc:View controllerName="demo.practice.practice.controller.View15"
+xmlns:mvc="sap.ui.core.mvc" 
+xmlns="sap.m"
+>
+
+<VBox class = "sapUiSmallMargin" width="20rem">
+    <Title text="Margin &amp; Padding Example" class = "sapUiSmallMarginBottom" />
+    <Panel 
+        headerText="Form Section"
+        class = "sapUiResponsivePadding"
+    >
+        <content>
+            <VBox class = "sapUiSmallMarginTop">
+                <Input placeholder="Enter First Name " class = "sapUiSmallMarginBottom"></Input>
+                <Input placeholder="Enter Last Name" class = "sapUiSmallMarginBottom"></Input>
+                <Button text="Submit" type="Emphasized" class = "sapUiSmallMarginTop"> </Button>
+            </VBox>
+         
+        </content>
+    
+    
+    </Panel>
+
+
+</VBox>
+</mvc:View> 

@@ -1,0 +1,12 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:Core="sap.ui.core">
+    <Dialog title = "My Fragment Dialog">
+        <VBox class = "sapUiSmallMargin">
+            <Text text="This is loaded from xml fragment" />
+        </VBox>
+        <endButton>
+            <Button text= "close" press = "onCloseFragment" />
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>

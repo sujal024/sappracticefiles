@@ -1,0 +1,13 @@
+<mvc:View controllerName="demo.practice.practice.controller.View18"
+xmlns:mvc="sap.ui.core.mvc" 
+xmlns="sap.m"
+>
+
+<VBox class = "sapUiSmallMargin" width="20rem">
+    <Title text="Load XML fragment" class = "sapUiSmallMarginBottom" />
+    <Button text="Open fragment" 
+    type="Emphasized" 
+    press="onOpenFragment"></Button>
+
+</VBox>
+</mvc:View> 

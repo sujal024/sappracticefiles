@@ -83,13 +83,13 @@
       ],
       "targets": {
         "TargetView1": {
-          "id": "View1",
-          "name": "View1"
+          "id": "View18",
+          "name": "View18"
         }
       }
     },
     "rootView": {
-      "viewName": "demo.practice.practice.view.View11",
+      "viewName": "demo.practice.practice.view.View18",
       "type": "XML",
       "id": "App",
       "async": true
